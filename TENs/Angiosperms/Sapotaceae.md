@@ -1,3 +1,5 @@
+![Sapotaceae ~rightflow](./_Sapotaceae/small.jpg)
+
 ## Sapotaceae Resource Centre
 
 __Administers:__ [Sapotaceae](/wfo-7000000545)
@@ -9,25 +11,14 @@ Sapotaceae: A pantropical family of flowering plants within the order *Ericales*
 
 The family currently has 4 subfamilies: Sarcospermatoideae, consisting of a single genus *Sarcosperma*, , Eberhardtioideae, consisting of a single genus, *Eberhardtia*, Sapotoideae which has 4 tribes: Sapoteae, Sideroxyleae, Isonandreae and Tseboneae and Chrysophylloideae with 1 tribe, Chrysophylleae.
 
-[![<p>Sarcosperma arboreum PW 959</p>](https://about.worldfloraonline.org/images/uploads/article_images/_gallerySquares/14839/Sarcosperma-arboreum-PW-959-Photo-P-wilkieDSCN7231.jpg)](https://about.worldfloraonline.org/images/uploads/article_images/Sarcosperma-arboreum-PW-959-Photo-P-wilkieDSCN7231.JPG)
+[![Sarcosperma arboreum PW 959 ~grid](./_Sapotaceae/Sarcosperma_arboreum_PW_959_Photo_P_wilkieDSCN7231.JPG)](./_Sapotaceae/Sarcosperma_arboreum_PW_959_Photo_P_wilkieDSCN7231.JPG)
+[![Ragala sanguinolenta Correa 395 ~grid](./_Sapotaceae/Ragala_sanguinolenta_Correa-395_Photo_credit_Francisco_Farroñay_&_Kaio_Cesar.jpg)](./_Sapotaceae/Ragala_sanguinolenta_Correa-395_Photo_credit_Francisco_Farroñay_&_Kaio_Cesar.jpg)
+[![Mimusops elengi PW537 ~grid](./_Sapotaceae/Mimusops_elengi_PW537-3_Photo_P_Wilkie.JPG)](./_Sapotaceae/Mimusops_elengi_PW537-3_Photo_P_Wilkie.JPG)
+[![Manilkara bidentata PW1002 ~grid](./_Sapotaceae/Manilkara_bidentata_PW1002_Photo_P_Wilkie_DSCN2369.JPG)](./_Sapotaceae/Manilkara_bidentata_PW1002_Photo_P_Wilkie_DSCN2369.JPG)
+[![Madhuca curtisii PW834 ~grid](./_Sapotaceae/Madhuca_curtisii_PW834_Photo_P_wilkie_DSC_9724.JPG)](./_Sapotaceae/Madhuca_curtisii_PW834_Photo_P_wilkie_DSC_9724.JPG)
+[![Chrysophyllum caucanum J Jiménez et al 2379 HUA ~grid](./_Sapotaceae/Madhuca_curtisii_PW834_Photo_P_wilkie_DSC_9724.JPG)](./_Sapotaceae/Madhuca_curtisii_PW834_Photo_P_wilkie_DSC_9724.JPG)
+[![Chromolucuma pentagona J Orozco et al 1166 FAUC ~grid](./_Sapotaceae/Chromolucuma_pentagona_J_Orozco_et_al_1166_(FAUC)_Photo_by_J_Orozco_flower.JPG)](./_Sapotaceae/Chromolucuma_pentagona_J_Orozco_et_al_1166_(FAUC)_Photo_by_J_Orozco_flower.JPG)
 
-[![<p>Ragala sanguinolenta Correa 395</p>](https://about.worldfloraonline.org/images/uploads/article_images/_gallerySquares/Ragala-sanguinolenta_Correa-395_Photo-credit-Francisco-Farro%C3%B1ay-Kaio-Cesar.jpg)](https://about.worldfloraonline.org/images/uploads/article_images/Ragala-sanguinolenta_Correa-395_Photo-credit-Francisco-Farro%C3%B1ay-Kaio-Cesar.jpg)
-
-[![<p>Planchonella obovata PW931</p>](https://about.worldfloraonline.org/images/uploads/article_images/_gallerySquares/14837/Planchonella-obovata-PW931-Photo-P-wilkie-DSCN9617.jpg)](https://about.worldfloraonline.org/images/uploads/article_images/Planchonella-obovata-PW931-Photo-P-wilkie-DSCN9617.JPG)
-
-[![<p>Palaquium obovatum SBG</p>](https://about.worldfloraonline.org/images/uploads/article_images/_gallerySquares/Palaquium_obovatum_SBG-Photo-A-Phang_2025.jpg)](https://about.worldfloraonline.org/images/uploads/article_images/Palaquium_obovatum_SBG-Photo-A-Phang_2025.jpg)
-
-[![<p>Mimusops elengi PW537</p>](https://about.worldfloraonline.org/images/uploads/article_images/_gallerySquares/14835/Mimusops-elengi-PW537-3-Photo-P-wilkie.jpg)](https://about.worldfloraonline.org/images/uploads/article_images/Mimusops-elengi-PW537-3-Photo-P-wilkie.JPG)
-
-[![<p>Manilkara bidentata PW1002</p>](https://about.worldfloraonline.org/images/uploads/article_images/_gallerySquares/14834/Manilkara-bidentata-PW1002-Photo-P-Wilkie-DSCN2369.jpg)](https://about.worldfloraonline.org/images/uploads/article_images/Manilkara-bidentata-PW1002-Photo-P-Wilkie-DSCN2369.JPG)
-
-[![<p>Madhuca curtisii PW834 </p>](https://about.worldfloraonline.org/images/uploads/article_images/_gallerySquares/14833/Madhuca-curtisii-PW834-Photo-P-wilkie-DSC_9724.jpg)](https://about.worldfloraonline.org/images/uploads/article_images/Madhuca-curtisii-PW834-Photo-P-wilkie-DSC_9724.JPG)
-
-[![<p>Chrysophyllum caucanum J Jiménez et al 2379 HUA</p>](https://about.worldfloraonline.org/images/uploads/article_images/_gallerySquares/Chrysophyllum-caucanum-J.-Jim%C3%A9nez-et-al.-2379-HUA-Photo-by-J.-Jim%C3%A9nez-fascicles.png)](https://about.worldfloraonline.org/images/uploads/article_images/Chrysophyllum-caucanum-J.-Jim%C3%A9nez-et-al.-2379-HUA-Photo-by-J.-Jim%C3%A9nez-fascicles.png)
-
-[![<p>Chrysophyllum caucanum J Jiménez et al 2379 HUA</p>](https://about.worldfloraonline.org/images/uploads/article_images/_gallerySquares/14831/Chrysophyllum-caucanum-J.-Jim%C3%A9nez-et-al.-2379-HUA-Photo-by-J.-Jim%C3%A9nez-fascicles.jpg)](https://about.worldfloraonline.org/images/uploads/article_images/Chrysophyllum-caucanum-J.-Jim%C3%A9nez-et-al.-2379-HUA-Photo-by-J.-Jim%C3%A9nez-fascicles.JPG)
-
-[![<p>Chromolucuma pentagona J Orozco et al 1166 FAUC</p>](https://about.worldfloraonline.org/images/uploads/article_images/_gallerySquares/14830/Chromolucuma-pentagona-J.-Orozco-et-al.-1166-FAUC-Photo-by-J.-Orozco-flower.jpg)](https://about.worldfloraonline.org/images/uploads/article_images/Chromolucuma-pentagona-J.-Orozco-et-al.-1166-FAUC-Photo-by-J.-Orozco-flower.JPG)
 
 **TEN members:**
 

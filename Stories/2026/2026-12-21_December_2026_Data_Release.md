@@ -52,7 +52,7 @@ Data cleaning and improvements to the data, were facilitated Rhakhis integrity r
 The WFO Plant List data are available in four places:
 - The WFO Plant List section of the WFO website, [https://wfoplantlist.org](https://wfoplantlist.org), is the main place to browse the data.
 - The WFO Plant List API, https://list.worldfloraonline.org, provides a machine readable version of the data and powers the version on the WFO website.
-- The Zenodo repository is under DOI [https://doi.org/10.5281/zenodo.7460141](https://doi.org/10.5281/zenodo.7460141). This DOI should be used when citing the WFO Plant List data in general as it will always resolve to the latest version of the data. Each edition of the WFO Plant List also has its own DOI should it be necessary to cite a particular version. The December 2026 version's DOI is [https://doi.org/10.5281/zenodo.25488478](https://doi.org/10.5281/zenodo.25488478) INSERT LINK.
+- The Zenodo repository is under DOI [https://doi.org/10.5281/zenodo.7460141](https://doi.org/10.5281/zenodo.7460141). This DOI should be used when citing the WFO Plant List data in general as it will always resolve to the latest version of the data. Each edition of the WFO Plant List also has its own DOI should it be necessary to cite a particular version. The December 2026 version's DOI is [https://doi.org/10.5281/zenodo.25488478](https://doi.org/10.5281/zenodo.25488478).
 - ChecklistBank (Catalogue of Life/GBIF) [https://www.checklistbank.org/dataset/2004/about](https://www.checklistbank.org/dataset/2004/about). The WFO Plant List can be browsed and downloaded from there.
 
 The June 2026 data release had been viewed 4431 times and downloaded 3769 times during this 6 month data cycle.

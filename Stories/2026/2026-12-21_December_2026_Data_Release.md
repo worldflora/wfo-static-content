@@ -4,7 +4,7 @@
 The December 2026 edition of the WFO Plant List and data release are now available, with improvements to nomenclatural data and updates to the classification from the global taxonomic community. Since the June 2026 edition, the WFO Plant List now includes:
 
 -	38,614 additional names were provided by IPNI, our Taxonomic Expert Networks (TENs) & WFO Content providers.
-  -	14,639 (38%) of those additional records have been placed in the classification by TENs or the General Curatorial Team as accepted or as synonyms, the rest remain unplaced.
+    -	14,639 (38%) of those additional records have been placed in the classification by TENs or the General Curatorial Team as accepted or as synonyms, the rest remain unplaced.
 -	487,235 name records have had classification, nomenclatural or reference updates. 100,100 of those have had a placement change.
 
 This data release has been co-authored by 463 scientists who have contributed to the WFO's consensus classification. Including 86 active editors editing over 13,699 records in the WFO's Rhakhis curation tool.

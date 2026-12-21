@@ -9,7 +9,7 @@ The December 2026 edition of the WFO Plant List and data release are now availab
 
 This data release has been co-authored by **463** scientists who have contributed to the WFO's consensus classification. Including **86** active editors editing over **13,699** records in the WFO's Rhakhis curation tool.
 
-Updates to the following family classifications have had edits made directly in Rhakhis by our TENS:
+Updates to the following family classifications have been made directly in Rhakhis by our TENS:
 - Acanthaceae
 - Annonaceae
 - Apocynaceae
@@ -42,6 +42,7 @@ The following classifications were updated using structured data provided by the
 - Gesneriaceae provided new classification via the [Gesneriaceae Resource Centre](https://padme.rbge.org.uk/grc/).
 
 The General Curatorial Team (GCT) has continued to expand curation efforts for non-Taxonomic Expert Network group. Editors have curated Altingiaceae, Mitrastemonaceae and Pandanaceae. Tropaeolaceae continues to be curated, and parts of Phyllanthaceae and Zygophyllaceae can been curated.
+
 Campanulaceae, Crassulaceae, Cucurbitaceae, Loranthaceae, Moraceae, Orobanchaceae, Polygalaceae, Proteaceae, Ranunculaceae, Rhamnaceae, Santalaceae, Violaceae and have been baselined to WCVP v.16 (2026).
 
 [General Curatorial Team - Family Curation tracker](https://github.com/orgs/worldflora/projects/3) this is currently being built. We are recording the baseline events and attaching sub-issues like corrections and literature to look at as they are received.
